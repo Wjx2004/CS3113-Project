@@ -76,4 +76,4 @@ The manuals and talisman are optional. The herbs, recipe, spirit core, and Merid
 
 ## Project files
 
-The game uses Entity, Map, and Scene classes, a fixed time step, three types of moving AI, animation, a shader, music, and sound effects. The source code is in main.cpp and CS3113/. The shader files are in shaders/. Game art and audio are in assets/. See [ASSET_CREDITS.md](ASSET_CREDITS.md) for their sources and licenses. Codex assisted with integrating the instructor’s starter classes.
+The game uses Entity, Map, and Scene classes, a fixed time step, three types of moving AI, animation, a shader, music, and sound effects. The source code is in main.cpp and CS3113/. The shader files are in shaders/. Game art and audio are in assets/. See [ASSET_CREDITS.md](ASSET_CREDITS.md) for their sources and licenses.
